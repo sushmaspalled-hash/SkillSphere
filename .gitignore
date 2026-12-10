@@ -1,0 +1,11 @@
+# Environment variables and database files
+.env
+users.db
+users_backup.db
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local backup files
+app_backup.py
